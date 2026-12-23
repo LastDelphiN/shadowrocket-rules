@@ -19,7 +19,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  AUTORULES_REPOSITORY: x-netloc/autorules
+  AUTORULES_REPOSITORY: LastDelphiN/autorules
   AUTORULES_REF: main
 
 jobs:
