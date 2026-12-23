@@ -20,7 +20,7 @@ ACTION_NAMES = {
 GENERAL = """[General]
 
 # URL-адрес обновления файла конфигурации
-update-url = https://cdn.jsdelivr.net/gh/LastDelphiN/shadowrocket-rules@main/shadowrocket.conf
+update-url = https://cdn.jsdelivr.net/gh/LastDelphiN/shadowrocket-rules@main/configs/{profile_id}.conf
 
 # Обход прокси для системных сетевых вызовов (например, push-уведомления, системные сервисы iOS)
 bypass-system = true
@@ -291,7 +291,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--geosite-in", type=Path)
     parser.add_argument("--geoip-in", type=Path)
     parser.add_argument("--out", required=True, type=Path)
-    parser.add_argument("--repository", default="x-netloc/shadowrocket-autorules")
+    parser.add_argument("--repository", default="LastDelphiN/shadowrocket-autorules")
     parser.add_argument("--config-ref", default="main")
     parser.add_argument("--rules-ref", default="dist")
     parser.add_argument(
