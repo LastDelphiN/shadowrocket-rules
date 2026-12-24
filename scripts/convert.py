@@ -17,12 +17,7 @@ ACTION_NAMES = {
     "reject": "REJECT",
 }
 
-GENERAL = """[General]
-
-# URL-адрес обновления файла конфигурации
-update-url = https://cdn.jsdelivr.net/gh/LastDelphiN/shadowrocket-rules@main/configs/{profile_id}.conf
-
-# Обход прокси для системных сетевых вызовов (например, push-уведомления, системные сервисы iOS)
+GENERAL = """# Обход прокси для системных сетевых вызовов (например, push-уведомления, системные сервисы iOS)
 bypass-system = true
 
 # Отключение поддержки IPv6
@@ -189,6 +184,11 @@ def render_config(
         "#",
         "# Generated from LastDelphiN/autorules. Do not edit by hand.",
         "# Add your server or subscription, then select the active server.",
+        "",
+        "[General]",
+        "",
+        "# URL-адрес обновления файла конфигурации",
+        f"update-url = {managed_url}",
         "",
         GENERAL,
         "",
