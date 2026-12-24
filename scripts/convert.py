@@ -13,7 +13,7 @@ from pathlib import Path
 from typing import Any
 
 UTCDATETIME = datetime.now(timezone.utc)
-UTCDATETIMESTR = UTCDATETIME.strftime()
+UTCDATETIMESTR = UTCDATETIME.strftime("%Y-%m-%d, %H:%M:%S %Z")
 
 ACTION_NAMES = {
     "direct": "DIRECT",
