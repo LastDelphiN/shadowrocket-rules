@@ -13,6 +13,7 @@ from pathlib import Path
 from typing import Any
 
 UTCDATETIME = datetime.now(timezone.utc)
+UTCDATETIMESTR = UTCDATETIME.strftime()
 
 ACTION_NAMES = {
     "direct": "DIRECT",
@@ -123,7 +124,7 @@ def convert_category(
 
     converter = convert_geosite_line if kind == "geosite" else convert_geoip_line
     lines = [
-        UTCDATETIME,
+        UTCDATETIMESTR,
         f"# {kind}:{category}",
         f"# Source: {upstream}",
         "# Auto-generated, do not edit by hand.",
