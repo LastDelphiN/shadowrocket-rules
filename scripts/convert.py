@@ -65,8 +65,8 @@ udp-policy-not-supported-behaviour = REJECT
 
 # Обязательно. Добавьте эти адреса в настройках программы Settings → GeoLite2 Database
 # Если у вас нет аккаунта на Maxmind и вы используете финальное правило Proxy или Auto
-# country: https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-Country.mmdb
-# asn: https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-ASN.mmdb"""
+# Country: https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-Country.mmdb
+# ASN: https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-ASN.mmdb"""
 
 
 class ConversionError(Exception):
