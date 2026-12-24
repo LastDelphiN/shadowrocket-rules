@@ -7,9 +7,12 @@ import argparse
 import ipaddress
 import sys
 import tomllib
+from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 from typing import Any
 
+UTCDATETIME = datetime.now(timezone.utc)
 
 ACTION_NAMES = {
     "direct": "DIRECT",
@@ -120,6 +123,7 @@ def convert_category(
 
     converter = convert_geosite_line if kind == "geosite" else convert_geoip_line
     lines = [
+        UTCDATETIME,
         f"# {kind}:{category}",
         f"# Source: {upstream}",
         "# Auto-generated, do not edit by hand.",
