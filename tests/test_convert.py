@@ -31,11 +31,11 @@ class LineConversionTests(unittest.TestCase):
     def test_geoip_rules(self) -> None:
         self.assertEqual(
             convert_geoip_line("192.0.2.0/24"),
-            "IP-CIDR,192.0.2.0/24",
+            "IP-CIDR,192.0.2.0/24,no-resolve",
         )
         self.assertEqual(
             convert_geoip_line("2001:db8::/32"),
-            "IP-CIDR6,2001:db8::/32",
+            "IP-CIDR6,2001:db8::/32,no-resolve",
         )
 
 
@@ -143,7 +143,7 @@ geosite = ["private"]
                 (root / "out/geosite/private.list").read_text(encoding="utf-8"),
             )
             self.assertIn(
-                "IP-CIDR,192.0.2.0/24",
+                "IP-CIDR,192.0.2.0/24,no-resolve",
                 (root / "out/geoip/private.list").read_text(encoding="utf-8"),
             )
             self.assertTrue((root / "out/configs/example.conf").is_file())
