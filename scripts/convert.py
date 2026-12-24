@@ -117,15 +117,15 @@ def convert_category(
     kind: str,
     category: str,
     upstream: str,
-    datetimeutc str,
+    curdatetime: str,
 ) -> int:
     if not src.is_file():
         raise ConversionError(f"missing upstream category: {kind}:{category} ({src})")
 
-    datetimeutc = UTCDATETIME.strftime("%Y-%m-%d, %H:%M:%S %Z")
+    curdatetime = UTCDATETIME.strftime("%Y-%m-%d, %H:%M:%S %Z")
     converter = convert_geosite_line if kind == "geosite" else convert_geoip_line
     lines = [
-        f"# Auto-generated at {datetimeutc}, do not edit manually",
+        f"# Auto-generated at {curdatetime}, do not edit manually",
         f"# {kind}:{category}",
         f"# Source: {upstream}",
         "",
@@ -175,7 +175,9 @@ def render_config(
     repository: str,
     config_ref: str,
     rules_ref: str,
+    curdatetime: str,
 ) -> str:
+    curdatetime = UTCDATETIME.strftime("%Y-%m-%d, %H:%M:%S %Z")
     profile_id = profile["id"]
     managed_url = (
         f"https://cdn.jsdelivr.net/gh/{repository}@{config_ref}/configs/{profile_id}.conf"
@@ -183,11 +185,11 @@ def render_config(
     rules_base = f"https://cdn.jsdelivr.net/gh/{repository}@{rules_ref}"
     lines = [
         f"#!MANAGED-CONFIG {managed_url} interval=3600 strict=false",
+        f"# Auto-generated at {curdatetime} from LastDelphiN/autorules. Do not edit manually.",
         "#",
         f"# {profile_id}",
         f"# {profile['description']}",
         "#",
-        "# Generated from LastDelphiN/autorules. Do not edit by hand.",
         "# Add your server or subscription, then select the active server.",
         "",
         "[General]",
