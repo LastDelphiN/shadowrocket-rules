@@ -105,7 +105,7 @@ def convert_geoip_line(line: str) -> str | None:
     if not line or line.startswith("#"):
         return None
     rule_type = "IP-CIDR6" if ":" in line else "IP-CIDR"
-    return f"{rule_type},{line}"
+    return f"{rule_type},{line},no-resolve"
 
 
 def convert_category(
