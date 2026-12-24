@@ -117,7 +117,6 @@ def convert_category(
     kind: str,
     category: str,
     upstream: str,
-    curdatetime: str,
 ) -> int:
     if not src.is_file():
         raise ConversionError(f"missing upstream category: {kind}:{category} ({src})")
@@ -175,7 +174,6 @@ def render_config(
     repository: str,
     config_ref: str,
     rules_ref: str,
-    curdatetime: str,
 ) -> str:
     curdatetime = UTCDATETIME.strftime("%Y-%m-%d, %H:%M:%S %Z")
     profile_id = profile["id"]
