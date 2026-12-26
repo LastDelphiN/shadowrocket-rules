@@ -1,0 +1,7 @@
+# Auto-generated at 2026-12-26, 23:42:07 UTC, do not edit manually
+# geosite:t2-ru
+# Source: runetfreedom/russia-v2ray-rules-dat@release
+
+DOMAIN-SUFFIX,b2c-digest.ru
+DOMAIN-SUFFIX,t2.ru
+DOMAIN-SUFFIX,tele2.ru

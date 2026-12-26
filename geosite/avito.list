@@ -1,0 +1,9 @@
+# Auto-generated at 2026-12-26, 23:42:07 UTC, do not edit manually
+# geosite:avito
+# Source: runetfreedom/russia-v2ray-rules-dat@release
+
+DOMAIN-SUFFIX,avito.com
+DOMAIN-SUFFIX,avito.ru
+DOMAIN-SUFFIX,avito.st
+DOMAIN-SUFFIX,avito.tech
+DOMAIN,stats.avito.ru

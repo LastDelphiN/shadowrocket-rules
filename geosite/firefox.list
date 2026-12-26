@@ -1,0 +1,12 @@
+# Auto-generated at 2026-12-26, 23:42:07 UTC, do not edit manually
+# geosite:firefox
+# Source: runetfreedom/russia-v2ray-rules-dat@release
+
+DOMAIN,mozilla-ohttp.fastly-edge.com
+DOMAIN,mozilla.map.fastly.net
+DOMAIN-SUFFIX,extendfirefox.com
+DOMAIN-SUFFIX,firefox-portal-detection.com
+DOMAIN-SUFFIX,firefox.com
+DOMAIN-SUFFIX,firefox.hu
+DOMAIN-SUFFIX,firefoxtweetmachine.com
+DOMAIN-SUFFIX,firefoxusercontent.com

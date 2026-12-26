@@ -1,0 +1,6 @@
+# Auto-generated at 2026-12-26, 23:42:07 UTC, do not edit manually
+# geosite:streamable
+# Source: runetfreedom/russia-v2ray-rules-dat@release
+
+DOMAIN-SUFFIX,embed-cdn.com
+DOMAIN-SUFFIX,streamable.com

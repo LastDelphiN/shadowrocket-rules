@@ -1,0 +1,8 @@
+# Auto-generated at 2026-12-26, 23:42:07 UTC, do not edit manually
+# geosite:lastfm
+# Source: runetfreedom/russia-v2ray-rules-dat@release
+
+DOMAIN,lastfm.freetls.fastly.net
+DOMAIN,lastfm-img.freetls.fastly.net
+DOMAIN,ws.audioscrobbler.com
+DOMAIN-SUFFIX,last.fm
